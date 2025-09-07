@@ -1,0 +1,8 @@
+name: 'Azure Login'
+description: 'A composite action to logout of Azure'
+runs:
+  using: 'composite'
+  steps:
+    - name: Logout of Azure
+      shell: bash
+      run: az logout || true
